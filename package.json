@@ -1,0 +1,20 @@
+{
+  "name": "gradetrack-mern",
+  "version": "2.0.0",
+  "description": "MERN stack grade tracking application",
+  "main": "server/server.js",
+  "scripts": {
+    "install-all": "npm install && cd client && npm install",
+    "start": "node server/server.js",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm start\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm start",
+    "build": "cd client && npm run build"
+  },
+  "keywords": ["MERN", "grade tracking"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
